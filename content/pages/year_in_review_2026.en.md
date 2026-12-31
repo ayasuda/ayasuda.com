@@ -17,11 +17,9 @@ On December 30 I asked ChatGPT, “Did we talk about the Arima Kinen?” I can f
 
 On January 13 I was picking over a mystery I'd written. I'd thought of the second incident too late and never made a satisfactory list of clues. By the third act I still hadn't settled what evidence my detective would confront the culprit with, or how. Well, that would do it. Next time, why not write the big reveal first?
 
-Enter *But Talisman Makers Can't Fight!?* The setting is a high school festival. My protagonist plants talismans. Once the angry spirit materializes, anyone inclined to wrestle it is welcome to the job. What if even the classroom the spirit appears in is part of the protagonist's setup? The reader thinks everyone's in terrible danger. As far as the protagonist is concerned, the fight was won before it began. That was the ending I wanted.
+Enter *But Talisman Makers Can't Fight!?* My protagonist makes talismans, and the setting is a high school festival. So what did I ask ChatGPT to draw for me? A floor plan of the school.
 
-Open the chat on February 27 and I'm still at that school. This time I'm furnishing the art prep room. Someone is coming to meet a lost soul. There's a painting that person left behind, a talisman asking for guidance, and a little mirror. All three could plausibly be sitting around a school, and I can plant what happens when they're brought together. Good. Now what do we call the set?
-
-A month and a half to get from defeating the final boss to a meeting about what to name the props. This is where the time goes when you write fiction.
+Open the chat on February 27 and I'm still at that school, only now I'm trying to name a prop. A month and a half earlier I'd been talking about how to write an ending. This is where the time goes when you write fiction.
 
 *Editor’s note — Back then, asking GPT-5 to draw something like a high school floor plan still tended to produce a layout that made no sense. So yes, half the time went into getting the prompt right.*
 
@@ -85,4 +83,4 @@ I didn't destroy the Earth every day. In September I'd mixed warm milk and drip 
 
 So. Having delegated this article and read the result, my feedback was, “Could you go back through more of the chats, in a bit more detail? This is such a broad overview I can't really tell what happened.”
 
-Hand over a year's worth of material to AI, then insist it let me spend longer in a particular scene. Come to think of it, I've been doing that all year, from the classroom where the final boss appears to the ramen I'd like to make in a game. If I read this again next year and have more notes, bear with me. I am, after all, the main reader.
+Hand over a year's worth of material to AI, then insist it let me spend longer in a particular scene. Come to think of it, I've been doing that all year, from the school floor plan to the ramen I'd like to make in a game. If I read this again next year and have more notes, bear with me. I am, after all, the main reader.
