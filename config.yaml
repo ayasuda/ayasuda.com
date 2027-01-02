@@ -12,11 +12,17 @@ languages:
     languageCode: ja-jp
     languageName: 日本語
     weight: 1
+    params:
+      ShowShareButtons: true
+      ShareButtons: ["x", "facebook"]
   en:
     languageCode: en-us
     languageName: English
     weight: 2
     hasCJKLanguage: false
+    params:
+      ShowShareButtons: true
+      ShareButtons: ["x", "reddit", "ycombinator"]
 hasCJKLanguage: true
 
 enableRobotsTXT: true
