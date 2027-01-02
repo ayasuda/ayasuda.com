@@ -59,6 +59,13 @@ params:
   showtoc: true
   tocopen: true
 
+  # トップページ (profileMode) に表示するアイコン。
+  # url は相対パスなので、/ では /index.xml、/en/ では /en/index.xml を指す。
+  socialIcons:
+    - name: rss
+      title: RSS
+      url: index.xml
+
   profileMode:
     enabled: true
     subtitle: "ayasuda の個人的なページ"
